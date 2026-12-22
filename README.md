@@ -39,28 +39,41 @@
 
 <h2>Selected work</h2>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=samdroz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263118759%3Fv%3D4&repos=samdroz%2FCampusOS%2Csamdroz%2Fportfolio%2Csamdroz%2FAI-PDF-RAG-Chatbot%2Csamdroz%2FProject_ARGUS&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=samdroz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263118759%3Fv%3D4&repos=samdroz%2FCampusOS%2Csamdroz%2Fportfolio%2Csamdroz%2FAI-PDF-RAG-Chatbot%2Csamdroz%2FProject_ARGUS&v=recruiter-projects-1&mode=dark" width="100%" alt="Sam Dharan Rozario R selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=samdroz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263118759%3Fv%3D4&repos=samdroz%2FCampusOS%2Csamdroz%2FProject_ARGUS%2Csamdroz%2FAI-PDF-RAG-Chatbot%2Csamdroz%2Fportfolio&v=recruiter-projects-20261223&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=samdroz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263118759%3Fv%3D4&repos=samdroz%2FCampusOS%2Csamdroz%2FProject_ARGUS%2Csamdroz%2FAI-PDF-RAG-Chatbot%2Csamdroz%2Fportfolio&v=recruiter-projects-20261223&mode=dark" width="100%" alt="Sam Dharan Rozario R selected projects" />
 </picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/samdroz/CampusOS">CampusOS</a></h3>
-<p>An open-source, offline-first Windows academic workspace with semester planning, attendance, configurable assessments, GPA/CGPA tracking and local backups.</p>
-<p><sub>React · TypeScript · FastAPI · SQLite</sub></p>
-<p><a href="https://github.com/samdroz/CampusOS">Explore the repository</a> · <a href="https://github.com/samdroz/CampusOS/releases">Releases</a></p>
-</td>
-</tr>
-</table>
+</p>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/samdroz/portfolio">Developer portfolio</a></h3><p>My projects, technical experience and certifications.</p><p><a href="https://samdrozportfolio.vercel.app">Visit website</a></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/samdroz/AI-PDF-RAG-Chatbot">AI PDF RAG Chatbot</a></h3><p>Document-based question answering with semantic retrieval and source citations.</p><p><sub>Python · LangChain · FAISS</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/samdroz/Project_ARGUS">Project ARGUS</a></h3><p>Multimodal misinformation and deepfake detection with explainable trust scores.</p><p><sub>FastAPI · PyTorch · Transformers</sub></p></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/samdroz/CampusOS">CampusOS</a></h3>
+<p>Offline-first Windows academic workspace with semester planning, attendance, configurable assessments, GPA/CGPA tracking and backups.</p>
+<p><sub>React · TypeScript · FastAPI · SQLite</sub></p>
+<p><a href="https://github.com/samdroz/CampusOS/releases">Download &amp; releases</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/samdroz/Project_ARGUS">Project ARGUS</a></h3>
+<p>Multimodal AI platform for misinformation and deepfake detection, with explainable trust scoring for text, images and video.</p>
+<p><sub>Python · FastAPI · PyTorch · Transformers</sub></p>
+<p><a href="https://github.com/samdroz/Project_ARGUS">Explore repository</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/samdroz/AI-PDF-RAG-Chatbot">AI PDF RAG Chatbot</a></h3>
+<p>PDF question answering with semantic retrieval, contextual responses and source citations.</p>
+<p><sub>Python · LangChain · FAISS</sub></p>
+<p><a href="https://github.com/samdroz/AI-PDF-RAG-Chatbot">Explore repository</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/samdroz/portfolio">Developer Portfolio</a></h3>
+<p>Personal website showcasing my software projects, technical skills, experience and certifications.</p>
+<p><sub>HTML · CSS · JavaScript · Vercel</sub></p>
+<p><a href="https://samdrozportfolio.vercel.app">Visit website</a></p>
+</td>
 </tr>
 </table>
 
